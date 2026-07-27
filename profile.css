@@ -260,7 +260,7 @@ body {
 body {
   background:
     linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
-    url("images/download.jpg");
+    url("download.jpg");
 
   background-size: cover;
   background-position: center;
