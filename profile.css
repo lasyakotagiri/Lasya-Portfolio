@@ -1,0 +1,281 @@
+:root {
+  --bg: #eef1f5;
+  --card: #ffffff;
+  --primary: #2563eb;
+  --text: #1e293b;
+  --subtext: #64748b;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* TOP */
+.top {
+  background: var(--card);
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.profile {
+  width: 100px;
+  border-radius: 50%;
+}
+
+/* BUTTON */
+.btn {
+  background: #0ea5a4;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(14,165,164,0.3);
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  background: var(--card);
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.tabs button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--subtext);
+}
+
+.tabs button.active-tab {
+  color: var(--primary);
+  font-weight: bold;
+  border-bottom: 2px solid var(--primary);
+}
+
+/* CONTENT */
+.content {
+  display: none;
+  background: var(--card);
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.content.active {
+  display: block;
+}
+
+/* CARD */
+.card {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 15px 0;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* SKILLS */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: #f8fafc;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.contact-card {
+  background: #f8fafc;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+.top,
+.tabs,
+.content {
+  box-shadow: 
+    0 10px 25px rgba(0,0,0,0.08),
+    0 2px 6px rgba(0,0,0,0.04);
+}
+.card,
+.skill-card,
+.contact-card {
+  box-shadow: 
+    0 4px 10px rgba(0,0,0,0.06),
+    0 1px 3px rgba(0,0,0,0.05);
+}
+.card:hover,
+.skill-card:hover,
+.contact-card:hover {
+  transform: translateY(-10px) scale(1.02);
+
+  box-shadow: 
+    0 20px 40px rgba(0,0,0,0.15),
+    0 10px 15px rgba(0,0,0,0.08);
+}
+.tabs {
+  box-shadow: 
+    0 6px 20px rgba(0,0,0,0.06);
+}
+h1 {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+h3 {
+  font-weight: 500;
+}
+
+p {
+  font-weight: 400;
+  color: #64748b;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+/* Center main content blocks */
+.content {
+  display: none;
+  max-width: 800px;
+  margin: 30px auto;   /* centers horizontally */
+  padding: 30px;
+  text-align: center;  /* center text */
+}
+
+.content.active {
+  display: block;
+}
+
+/* Headings spacing */
+h2 {
+  margin-bottom: 20px;
+}
+/* Center main content blocks */
+.content {
+  display: none;
+  max-width: 800px;
+  margin: 30px auto;   /* centers horizontally */
+  padding: 30px;
+  text-align: center;  /* center text */
+}
+
+.content.active {
+  display: block;
+}
+
+/* Headings spacing */
+h2 {
+  margin-bottom: 20px;
+}
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Make cards look consistent */
+.education-grid .card {
+  text-align: left;   /* content inside looks better left-aligned */
+}
+@media (max-width: 768px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}.contact-card p {
+  color: #64748b;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-card p:hover {
+  color: #2563eb;
+  transform: scale(1.03);
+}
+
+
+
+
+
+
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background-image: url("images/download.jpg"); /* your file name */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+body {
+  background:
+    linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+    url("images/download.jpg");
+
+  background-size: cover;
+  background-position: center;
+}.profile {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px;
+}
