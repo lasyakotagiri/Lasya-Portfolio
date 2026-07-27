@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lasya Portfolio</title>
+
+<link rel="stylesheet" href="profile.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 🔷 TOP CARD -->
+<section class="top">
+  <img src="images/pic.png" alt="profile" class="profile">
+
+  <h1>Lasya</h1>
+  <p>Java Full Stack Developer</p>
+
+  <p class="intro">
+    Highly motivated B.Tech student seeking perfect position to utilize my communication skills, theoritically
+understanding, develop practical skills, in contributing to the growth and success of an organization. I am eager
+to apply my knowledge in my position .I am eagerly seeking an opportunity to thrive in a dynamic and
+demanding environment, where I can elevate my skills and knowledge.
+    Looking for opportunities as a Full Stack Developer.
+  </p>
+
+  <a href="files/lasya-resume.pdf" download class="btn">
+    <i class="fa-solid fa-download"></i> Download Resume
+  </a>
+</section>
+
+<!-- 🔷 TABS -->
+<div class="tabs">
+  <button onclick="showSection('about', this)" class="active-tab">About Me</button>
+  <button onclick="showSection('education', this)">Education</button>
+  <button onclick="showSection('certificates', this)">Certificates</button>
+  <button onclick="showSection('projects', this)">Projects</button>
+  <button onclick="showSection('skills', this)">Skills</button>
+  <button onclick="showSection('contact', this)">Contact</button>
+</div>
+
+<!-- 🔷 ABOUT -->
+<div id="about" class="content active">
+  <h2>About Me</h2>
+  <p>
+    I am a Java Full Stack Developer with strong skills in Spring Boot, REST APIs, and frontend technologies.
+    I am actively looking for a role where I can grow and contribute.
+  </p>
+</div>
+
+<!-- 🔷 EDUCATION -->
+
+  <div id="education" class="content">
+  <h2>Education</h2>
+
+  <div class="education-grid">
+
+    <div class="card">
+      <h3>B.Tech</h3>
+      <p><strong>College:</strong> Malla Reddy University </p>
+      <p><strong>Year:</strong> 2021–2025</p>
+      <p><strong>CGPA:</strong> 8.64</p>
+    </div>
+
+    <div class="card">
+      <h3>Intermediate</h3>
+      <p><strong>College:</strong> Srichaitanya Junior college</p>
+      <p><strong>Year:</strong> 2019–2021</p>
+      <p><strong>Marks:</strong> 976</p>
+    </div>
+
+    <div class="card">
+      <h3>School</h3>
+      <p><strong>School:</strong> Krishnaveni Talent School</p>
+      <p><strong>Year:</strong> 2019</p>
+      <p><strong>CGPA:</strong> 9.3</p>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- 🔷 CERTIFICATES -->
+<div id="certificates" class="content">
+  <h2>Certifications</h2>
+
+  <div class="card">
+    <h3>JAVA</h3>
+    <p>NPTEL ONLINE CERTIFICATION</p>
+  </div>
+
+  <div class="card">
+    <h3>ENGLISH</h3>
+    <p>Cambridge English Empower Level B2 course  </p>
+  </div>
+
+  <div class="card">
+    <h3>HTML, CSS, and JAVASCRPIT</h3>
+    <p>Coursera Platform</p>
+  </div>
+</div>
+
+<!-- 🔷 PROJECTS -->
+<div id="projects" class="content">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Budget Tracker</h3>
+    <p>The Budget Tracking App helps users manage their finances effectively. It allows adding, removing, and
+searching expenses with name and cost details. Users can set or edit a budget, view total spending, and see the
+remaining balance. </p>
+  </div>
+
+  <div class="card">
+    <h3>Employee Management(Console based)</h3>
+    <p>Employee Management (Console-based) is a simple application that allows users to manage employee
+records through a text-based interface. It supports operations like adding, updating, viewing, searching, and
+deleting employee details, helping organizations maintain structured data efficiently without a graphical user
+interface.</p>
+  </div>
+</div>
+
+<!-- 🔷 SKILLS -->
+<div id="skills" class="content">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <i class="fa-solid fa-code"></i>
+      <h3>Front-End</h3>
+      <p>HTML, CSS, JavaScript,React JS</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-solid fa-server"></i>
+      <h3>Back-End</h3>
+      <p>Java,JDBC,Hibetnate, Spring , Spring boot</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-solid fa-database"></i>
+      <h3>Database</h3>
+      <p>MySQL,PLSQL</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fa-solid fa-gear"></i>
+      <h3>Tools</h3>
+      <p>Git, Eclipse, VS Code</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- 🔷 CONTACT -->
+<div id="contact" class="content">
+  <h2>Contact</h2>
+
+  <div class="contact-grid">
+
+    <div class="contact-card">
+      <h3>Email</h3>
+      <p onclick="window.location.href='mailto:yourmail@gmail.com'">
+        kotagirilasya01@gmail.com
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <h3>Phone</h3>
+      <p onclick="window.location.href='tel:1234567890'">
+        9391212928
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <h3>GitHub</h3>
+      <p onclick="window.open('https://github.com')">
+        https://github.com/lasyakotagiri/lasya
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <h3>LinkedIn</h3>
+      <p onclick="window.open('https://linkedin.com')">
+        https://www.linkedin.com/in/kotagiri-lasya/
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<script src="profile.js"></script>
+</body>
+</html>
